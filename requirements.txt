@@ -1,0 +1,14 @@
+streamlit
+google-genai
+pymupdf
+pypdf
+faiss-cpu
+sentence-transformers
+numpy
+scikit-learn
+pandas==2.2.3
+plotly
+pillow
+python-dotenv
+gTTS
+pytest
